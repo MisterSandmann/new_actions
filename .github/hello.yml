@@ -1,0 +1,23 @@
+name: Hello Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Repository auschecken
+        uses: actions/checkout@v4
+
+      - name: Begrüßung ausgeben
+        run: echo "Hello from GitHub Acions!"
+
+      - name: Altuelles Datum anzeigen
+        run: date
+
+      - name: Dateien im Repository anzeigen
+        run: ls -la
